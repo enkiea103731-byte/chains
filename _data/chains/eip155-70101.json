@@ -1,9 +1,9 @@
 {
-  "name": "EKI Mainnet",
+  "name": "EKI Chain",
   "chain": "EKI",
   "icon": "eki",
   "rpc": [
-    "https://www.eki-chain.cloud-ip.cc/rpc"
+    "https://eki-chain.onrender.com"
   ],
   "faucets": [],
   "nativeCurrency": {
@@ -15,11 +15,6 @@
   "shortName": "eki",
   "chainId": 70101,
   "networkId": 70101,
-  "explorers": [
-    {
-      "name": "EKI Explorer",
-      "url": "https://www.eki-chain.cloud-ip.cc",
-      "standard": "EIP3091"
-    }
-  ]
+  "slip44": 70101,
+  "explorers": []
 }
